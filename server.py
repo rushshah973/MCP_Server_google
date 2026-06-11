@@ -15,10 +15,7 @@ logger = logging.getLogger("google_mcp_server")
 
 def create_server() -> FastMCP:
     """Create and configure the FastMCP server instance."""
-    mcp = FastMCP(
-        "Google MCP Server",
-        description="Model Context Protocol Server for Gmail and Google Docs integrations."
-    )
+    mcp = FastMCP("Google MCP Server")
     
     # Register Gmail and Docs tools
     register_gmail_tools(mcp)
