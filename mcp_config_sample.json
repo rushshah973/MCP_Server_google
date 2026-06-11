@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "google-mcp-server": {
+      "command": "/Users/rushabh/.virtualenvs/mcp-env/bin/python",
+      "args": [
+        "/Users/rushabh/NextLeap Projects /Google MCP Server/server.py",
+        "--transport",
+        "stdio"
+      ],
+      "env": {
+        "GOOGLE_CREDENTIALS_FILE": "/Users/rushabh/NextLeap Projects /Google MCP Server/credentials.json",
+        "GOOGLE_TOKEN_FILE": "/Users/rushabh/NextLeap Projects /Google MCP Server/token.json"
+      }
+    }
+  }
+}
